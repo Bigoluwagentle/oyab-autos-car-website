@@ -1,0 +1,38 @@
+[
+    { 
+        "name": "Convertible", 
+        "price": "35,000", 
+        "image": "/audi.jpg",
+        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
+    },
+    { 
+        "name": "Converti", 
+        "price": "35,090", 
+        "image": "/benz.jpg",
+        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
+    },
+    { 
+        "name": "Convert", 
+        "price": "3,000", 
+        "image": "/audi.jpg",
+        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
+    },
+    { 
+        "name": "Convertible", 
+        "price": "35,000", 
+        "image": "/audi.jpg",
+        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
+    },
+    { 
+        "name": "Converti", 
+        "price": "35,090", 
+        "image": "/benz.jpg",
+        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
+    },
+    { 
+        "name": "Convert", 
+        "price": "3,000", 
+        "image": "/audi.jpg",
+        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
+    }
+]

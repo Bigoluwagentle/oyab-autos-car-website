@@ -1,0 +1,50 @@
+#contact{
+    > summary{
+        margin-top: 150px;
+        > h2{
+            text-align: center;
+            letter-spacing: 3px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        > form{
+            width: 80%;
+            margin: 30px auto;
+            > nav{
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                margin-bottom: 30px;
+                > label{
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    margin-bottom: 3px;
+                    color: rgb(79, 79, 219);
+                }
+                > input, textarea{
+                    flex: 1;
+                    min-height: 35px;
+                    padding: 10px;
+                    border: none;
+                    outline: none;
+                    border-bottom: 2px solid rgb(79, 79, 219);
+                }
+                > button{
+                    min-height: 50px;
+                    background-color: rgb(79, 79, 219);
+                    color: #FFF;
+                    border: none;
+                    border-radius: 5px;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}
+@media screen and (max-width:800px){
+    #contact{
+        > summary{
+            > form{
+                width: 90%;
+            }
+        }
+    }
+}
