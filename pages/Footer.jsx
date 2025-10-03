@@ -17,7 +17,7 @@ function Footer(){
                 <div>
                     <i class="fa-brands fa-whatsapp" onClick={() => {
                         const go = document.createElement("a");
-                        go.href = "https://wa.me/8034003361";
+                        go.href = "https://wa.me/+2348034003361";
                         go.target = "_blank";
                         go.click();
                         document.querySelector("body").appendChild(go);
