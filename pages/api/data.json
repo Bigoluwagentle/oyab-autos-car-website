@@ -1,38 +1,62 @@
 [
-    { 
-        "name": "Convertible", 
-        "price": "35,000", 
-        "image": "/audi.jpg",
-        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
-    },
-    { 
-        "name": "Converti", 
-        "price": "35,090", 
-        "image": "/benz.jpg",
-        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
-    },
-    { 
-        "name": "Convert", 
-        "price": "3,000", 
-        "image": "/audi.jpg",
-        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
-    },
-    { 
-        "name": "Convertible", 
-        "price": "35,000", 
-        "image": "/audi.jpg",
-        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
-    },
-    { 
-        "name": "Converti", 
-        "price": "35,090", 
-        "image": "/benz.jpg",
-        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
-    },
-    { 
-        "name": "Convert", 
-        "price": "3,000", 
-        "image": "/audi.jpg",
-        "description": "Four door vehicles offering a balance of comfort, fuel efficiency, and affordability" 
-    }
+  { 
+    "id": 1,
+    "name": "Foreign Used Hyundai Sonata Sport 2.0T (Black)", 
+    "price": "17.5M", 
+    "image": "/img7.jpg",
+    "description": "Turbocharged engine for power performance",
+    "description2": "Smooth automatic transmission",
+    "description3": "Fuel-efficient & reliable",
+    "description4": "Buy and Drive. Nothing to fix"
+  },
+  { 
+    "id": 2,
+    "name": "Foreign Used Hyundai Sonata Sport 2.0T (Black)", 
+    "price": "17.5M", 
+    "image": "/img8.jpg",
+    "description": "Turbocharged engine for power performance",
+    "description2": "Smooth automatic transmission",
+    "description3": "Fuel-efficient & reliable",
+    "description4": "Buy and Drive. Nothing to fix"
+  },
+  { 
+    "id": 3,
+    "name": "Foreign used 2013 Hyundai Sonata (Wine Red)", 
+    "price": "Negotiable", 
+    "image": "/img5.jpg",
+    "description": "Neat interior & exterior",
+    "description2": "Smooth automatic transmission",
+    "description3": "Fuel-efficient engine",
+    "description4": "Buy and Drive. Nothing to fix"
+  },
+  { 
+    "id": 4,
+    "name": "Foreign used 2008 Toyota Camry (Blue)", 
+    "price": "11M", 
+    "image": "/img1.jpg",
+    "description": "Smooth automatic transmission",
+    "description2": "Fuel-efficient and powerful engine",
+    "description3": "Fuel-efficient engine",
+    "description4": "Buy and Drive. Nothing to fix"
+  },
+  { 
+    "id": 5,
+    "name": "Foreign used 2013 Hyundai Sonata (Wine Red)", 
+    "price": "Negotiable",
+    "image": "/img5.jpg",
+    "description": "Neat interior & exterior",
+    "description2": "Smooth automatic transmission",
+    "description3": "Fuel-efficient engine",
+    "description4": "Buy and Drive. Nothing to fix"
+  },
+  { 
+    "id": 6,
+    "name": "Foreign used 2013 Hyundai Sonata (Wine Red)", 
+    "price": "Negotiable",
+    "image": "/img6.jpg",
+    "description": "Neat interior & exterior",
+    "description2": "Chilling AC",
+    "description3": "Fuel-efficient engine",
+    "description4": "Buy and Drive. Nothing to fix"
+  }
 ]
